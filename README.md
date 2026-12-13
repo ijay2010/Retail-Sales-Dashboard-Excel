@@ -22,8 +22,17 @@ I built a Retail Sales Dashboard in Excel from a real retail dataset to turn mes
 - Bar & Column Charts
 - Data Cleaning & Formatting
 
+## Data Source
+- Dataset: Retail Sales Dataset
+- Platform: Kaggle
+- Author: danielsowah123
+- Period: January 2022 - December 2025
+- Records: 18,045 transactions
+- Link: https://www.kaggle.com/datasets/danielsowah123/retail-sales-dataset
+
 ## Files
 - Retail Sales Dashboard.xlsx - Contains Raw_Data, Product Analysis, and Dashboard sheets
+  
 ## Author
 Ijeoma Umeh - Aspiring Data Analyst
 LinkedIn: https://www.linkedin.com/in/umehijeomapeace
